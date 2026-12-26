@@ -1,0 +1,24 @@
+{
+  "schema": "tradejs-launch-report/v1",
+  "strategy": "CupAndHandle",
+  "candidate": "CupAndHandle with a one-hour BTC direction filter",
+  "sourceSha256": "693fa86e8003a731ba882e2377dd7c222c37432241941426ffc6b2d6e3566ea8",
+  "metrics": {
+    "trades": 115,
+    "pnl": 201.71024590740086,
+    "maxDrawdown": 48.755972716519864,
+    "maxLossStreak": 3,
+    "profitFactor": 1.4409442873189429,
+    "winRatePercent": 59.130434782608695,
+    "maxDrawdownDurationDays": 167.19791666666666
+  },
+  "researchRiskUsdt": 10,
+  "period": {
+    "start": 1703030400000,
+    "end": 1797638400000
+  },
+  "chart": {
+    "caption": "Retrospective three-year comparison after costs at 10 USDT risk. The chart uses closed trades. The advantage is statistically inconclusive.",
+    "sha256": "57fc9e9ef8a9f56f537a413e0ff1791f4542095b2ee92b89326a053631ee08b3"
+  }
+}
