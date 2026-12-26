@@ -32,11 +32,13 @@ The chart labels the two rims, rounded cup, bounded handle, and the rim breakout
 The illustration is schematic, not market data. Exact thresholds, confirmation
 rules, and risk parameters come from the active TradeJS strategy config.
 
-## Optional entry filter
+## Optional entry filters
 
 Set `CUPHANDLE_FILTER_BTC_1H` to `true` to apply the filter after the existing entry gate. The default is `false`. Skip a long when BTC closed lower over the last hour, or a short when it closed higher. An unchanged BTC price permits either direction. The comparison uses the latest closed M15 candle and the close four bars earlier.
 
-When enabled, the filter requires a TradeJS host that provides contiguous `previousCandles` to the entry hook. Missing history, a different interval or an older host blocks new entries. Exits remain available. The packaged launch report covers a retrospective comparison and its uncertainty.
+Set `CUPHANDLE_FILTER_SPENT` to `true` to skip an entry when the symbol has already moved more than two standard deviations in the trade direction over the last hour. CupSpent compares the latest closed M15 price with the close four bars earlier. It measures volatility as the population standard deviation of close-to-open returns (close divided by open minus one) on the 96 preceding M15 candles, excluding the signal candle. A move exactly at the threshold is allowed. The default is `false`.
+
+With both filters enabled, BTC direction is checked first and either filter can block an entry. Each enabled filter requires contiguous `previousCandles` from the TradeJS host. Missing history, a different interval or an older host blocks new entries. Exits remain available. The packaged launch reports describe the retrospective comparisons and their limitations.
 
 ## Install
 

@@ -1,0 +1,24 @@
+{
+  "schema": "tradejs-launch-report/v1",
+  "strategy": "CupAndHandle",
+  "candidate": "CupAndHandle with BTC direction and CupSpent filters on M15",
+  "sourceSha256": "ffc6e7d4b066ac4b0b61e689feb31e07c331c4572948aaf49bb6b964c181b74f",
+  "metrics": {
+    "trades": 73,
+    "pnl": 208.75544275213872,
+    "maxDrawdown": 25.633686857850023,
+    "maxLossStreak": 2,
+    "profitFactor": 1.7962639487895733,
+    "winRatePercent": 63.013698630136986,
+    "maxDrawdownDurationDays": 133.02083333333334
+  },
+  "researchRiskUsdt": 10,
+  "period": {
+    "start": 1703030400000,
+    "end": 1797638400000
+  },
+  "chart": {
+    "caption": "Three-year retrospective after costs at 10 USDT risk. Drawdown uses closed trades. The additional profit over BTC alone was statistically inconclusive and depended on one skipped loss.",
+    "sha256": "7847e9ca4da5355e5496942faaf93ea5afaab57a234f6875304ee0ccc8292487"
+  }
+}

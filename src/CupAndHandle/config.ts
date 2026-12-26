@@ -30,6 +30,7 @@ export const config = {
   RISK_MARKET_IMPACT_BPS: 0,
   MAX_LOSS_VALUE: 10,
   CUPHANDLE_FILTER_BTC_1H: false as boolean,
+  CUPHANDLE_FILTER_SPENT: false as boolean,
   MA_FAST: 14,
   MA_MEDIUM: 49,
   MA_SLOW: 50,
